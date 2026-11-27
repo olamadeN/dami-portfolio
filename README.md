@@ -6,7 +6,7 @@
 [![Create React App](https://img.shields.io/badge/Create_React_App-5.0.1-09D3AC?logo=createreactapp&logoColor=white)](https://create-react-app.dev/)
 [![Firebase Hosting](https://img.shields.io/badge/Firebase_Hosting-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/docs/hosting)
 
-A personal portfolio website for **Oluwadamilola Elizabeth Adeniji**, showcasing her background, selected product and UI/UX design projects, and contact information. Visitors can explore project case studies, learn about her experience and get in touch.
+A personal portfolio website for **UI/UX Designer**, showcasing her background, selected product and UI/UX design projects, and contact information. Visitors can explore project case studies, learn about her experience and get in touch.
 
 ## Key Features
 
@@ -77,60 +77,6 @@ npm run build
 ```
 
 The optimised static build is generated in the `build/` directory.
-
-## Project Structure
-
-```text
-dami-portfolio/
-├── public/
-│   ├── data/
-│   │   └── caseStudies.json
-│   ├── images and documents
-│   ├── index.html
-│   ├── manifest.json
-│   └── robots.txt
-├── src/
-│   ├── components/
-│   │   ├── cards/
-│   │   ├── carousel/
-│   │   ├── footer/
-│   │   ├── footerNav/
-│   │   ├── loading/
-│   │   └── nav/
-│   ├── img/
-│   ├── pages/
-│   │   ├── about/
-│   │   ├── contact/
-│   │   ├── details/
-│   │   ├── homepage/
-│   │   └── work/
-│   ├── App.js
-│   ├── index.js
-│   └── index.css
-├── firebase.json
-├── package.json
-└── README.md
-```
-
-## Deployment
-
-The repository includes Firebase Hosting configuration. To deploy, install and configure the [Firebase CLI](https://firebase.google.com/docs/cli), authenticate with the Firebase account that has access to the hosting project, then run:
-
-```bash
-npm run build
-firebase deploy
-```
-
-The Firebase Hosting configuration publishes the contents of the `build/` directory and rewrites application routes to `index.html` for client-side routing.
-
-## My Contributions
-
-- Developed the portfolio frontend using React, structuring the application into reusable components and page-level modules.
-- Implemented client-side navigation and dynamic project case-study routes using React Router.
-- Built the project showcase experience, loading case-study content from a JSON data file.
-- Integrated carousel and scroll-animation libraries to support project presentation and page interactions.
-- Implemented page-specific metadata and sanitisation of HTML content used in case studies.
-- Configured the project for static production builds and Firebase Hosting deployment.
 
 ---
 
