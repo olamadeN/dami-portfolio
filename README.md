@@ -1,77 +1,137 @@
-# Getting Started with Create React App
+# Damilola's Portfolio
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
 [![React Router](https://img.shields.io/badge/React_Router-6.26.2-CA4245?logo=reactrouter&logoColor=white)](https://reactrouter.com/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![AOS](https://img.shields.io/badge/AOS-2.3.4-555555)](https://michalsnik.github.io/aos/)
-[![React Icons](https://img.shields.io/badge/React_Icons-5.3.0-E91E63)](https://react-icons.github.io/react-icons/)
-[![DOMPurify](https://img.shields.io/badge/DOMPurify-3.2.2-4B8BBE)](https://github.com/cure53/DOMPurify)
+[![Create React App](https://img.shields.io/badge/Create_React_App-5.0.1-09D3AC?logo=createreactapp&logoColor=white)](https://create-react-app.dev/)
+[![Firebase Hosting](https://img.shields.io/badge/Firebase_Hosting-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/docs/hosting)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A personal portfolio website for **Oluwadamilola Elizabeth Adeniji**, showcasing her background, selected product and UI/UX design projects, and contact information. Visitors can explore project case studies, learn about her experience and get in touch.
 
-## Available Scripts
+## Key Features
 
-In the project directory, you can run:
+- **Portfolio homepage** introducing the designer and featuring selected case studies.
+- **Project gallery** with individual case-study pages containing project context, scope, design details and outcomes.
+- **About page** presenting biography, education and professional experience.
+- **Contact page** with links to email, WhatsApp, LinkedIn and telephone contact.
+- **Responsive navigation** for moving between the main portfolio sections.
+- **Animated page elements** using AOS (Animate On Scroll).
+- **Dynamic page metadata** for portfolio sections and individual project case studies.
 
-### `npm start`
+## Tech Stack
 
-Runs the app in the development mode.\\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Technology | Purpose |
+| --- | --- |
+| React 18 | User interface development |
+| Create React App | Development tooling and production builds |
+| React Router 6 | Client-side routing and navigation |
+| CSS | Global and component-level styling |
+| AOS | Scroll-triggered animations |
+| React Icons | Interface icons |
+| React Responsive Carousel | Carousel interactions |
+| React Helmet Async | Page-level document metadata |
+| DOMPurify | Sanitising HTML rendered in project case-study content |
+| Firebase Hosting | Static site hosting and deployment |
 
-The page will reload when you make changes.\\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js
+- npm
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Clone the repository:
 
-The build is minified and the filenames include the hashes.\\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/olamadeN/dami-portfolio.git
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Move into the project directory:
 
-### `npm run eject`
+```bash
+cd dami-portfolio
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Install dependencies:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm install
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Run Locally
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this wouldn't be useful if you couldn't customize it when you are ready for it.
+Start the development server:
 
-## Learn More
+```bash
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The application will be available at [http://localhost:3000](http://localhost:3000).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Create a Production Build
 
-### Code Splitting
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The optimised static build is generated in the `build/` directory.
 
-### Analyzing the Bundle Size
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```text
+dami-portfolio/
+├── public/
+│   ├── data/
+│   │   └── caseStudies.json
+│   ├── images and documents
+│   ├── index.html
+│   ├── manifest.json
+│   └── robots.txt
+├── src/
+│   ├── components/
+│   │   ├── cards/
+│   │   ├── carousel/
+│   │   ├── footer/
+│   │   ├── footerNav/
+│   │   ├── loading/
+│   │   └── nav/
+│   ├── img/
+│   ├── pages/
+│   │   ├── about/
+│   │   ├── contact/
+│   │   ├── details/
+│   │   ├── homepage/
+│   │   └── work/
+│   ├── App.js
+│   ├── index.js
+│   └── index.css
+├── firebase.json
+├── package.json
+└── README.md
+```
 
-### Making a Progressive Web App
+## Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+The repository includes Firebase Hosting configuration. To deploy, install and configure the [Firebase CLI](https://firebase.google.com/docs/cli), authenticate with the Firebase account that has access to the hosting project, then run:
 
-### Advanced Configuration
+```bash
+npm run build
+firebase deploy
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The Firebase Hosting configuration publishes the contents of the `build/` directory and rewrites application routes to `index.html` for client-side routing.
 
-### Deployment
+## My Contributions
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Developed the portfolio frontend using React, structuring the application into reusable components and page-level modules.
+- Implemented client-side navigation and dynamic project case-study routes using React Router.
+- Built the project showcase experience, loading case-study content from a JSON data file.
+- Integrated carousel and scroll-animation libraries to support project presentation and page interactions.
+- Implemented page-specific metadata and sanitisation of HTML content used in case studies.
+- Configured the project for static production builds and Firebase Hosting deployment.
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Project repository: [github.com/olamadeN/dami-portfolio](https://github.com/olamadeN/dami-portfolio)
