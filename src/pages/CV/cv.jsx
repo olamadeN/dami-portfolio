@@ -3,13 +3,6 @@ import { MdArrowOutward } from "react-icons/md";
 import Fnav from '../../components/footerNav/fNav';
 import { Link } from 'react-router-dom';
 
-/* const handleDownloadCV = () => {
-    const cv = document.createElement('a');
-    cv.href = '/data/ElizabethOluwadamilolaCv.pdf';  // Path to your file in the public folde
-    cv.download = 'ElizabethOluwadamilolaCv.pdf';
-    cv.click();
-}
- */
 const Cv = () => {
     return ( 
         <>
@@ -67,11 +60,9 @@ const Cv = () => {
                     <p className="cvEmail">adenijioluwadamilola9@gmail.com</p>
                     <Link to='https://drive.google.com/file/d/1kmCaXkeqmnvhDSNG3i8BeeJZAn1qcxck/view?usp=drivesdk' target='_blank'><button className="button cvBtn">View CV <MdArrowOutward className='arrow' size={17} /></button> </Link>   
                 </div>
-
             </div>
             <Fnav />
         </>
-        
     );
 }
  
