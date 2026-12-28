@@ -41,12 +41,10 @@
 }
 .workCard{
     display: flex;
-    /* gap:3rem; */
     gap:5%;
     height: 480px;
 }
 .workCardTxt{
-    /* width:34.5rem; */
     width: 47%;
 }
 .workCardTxt > p{
@@ -62,17 +60,14 @@
     object-fit: cover;
     border-radius: 1rem;
     object-position: top;
-    /* width: 37.5rem; */
     width: 51%;
 }
-
 
 @media only screen and (max-width: 600px) {
     .work >.workBanner >img{
         height: 230px;
         object-fit: scale-down, cover;
         object-position: top;
-    
     }
     .workDescription{
         font-size: 0.75rem;
@@ -99,7 +94,6 @@
         width: 14px;
         height: 14px;
     }
-
     .workCard{
         height: max-content;
         margin: 40px auto;
@@ -107,16 +101,15 @@
         gap: 3%;
     }
     .workCardTxt {
-        /* width: 34.5rem; */
         width: 51%;
     }
     .cardTxt{
         font-size: 0.75rem;
-        display: -webkit-box;          /* Enable flexbox layout */
-        -webkit-box-orient: vertical;  /* Set the box orientation to vertical */
-        -webkit-line-clamp: 3;         /* Number of lines to display */
+        display: -webkit-box;          
+        -webkit-box-orient: vertical; 
+        -webkit-line-clamp: 3; 
         line-clamp: 5;
-        overflow: hidden;              /* Hide overflow text */
+        overflow: hidden; 
         text-overflow: ellipsis;
     }
     .workCardTxt .tags{
@@ -139,7 +132,6 @@
     }
     .workCard > img{
         border-radius: 1rem;
-        /* width: 37.5rem; */
         width: 45%;
         height: 230px;
         object-fit: scale-down, cover;
