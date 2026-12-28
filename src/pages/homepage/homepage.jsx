@@ -3,11 +3,9 @@ import userImg from '../../img/DAMI2.jpeg';
 import HomeCarousel from '../../components/carousel/carousel';
 import Cards from '../../components/cards/cards';
 import React, { useEffect, useState } from 'react';
-
-
-
-/* import { MdArrowOutward } from "react-icons/md"; */
 import Footer from '../../components/footer/footer'
+
+
 const Homepage = () => {
     const [data, setData] = useState(null)
     useEffect(()=> {
