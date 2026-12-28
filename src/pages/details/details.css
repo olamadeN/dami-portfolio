@@ -21,7 +21,6 @@
     font-weight: 400;
     line-height: 24px;
     text-align: center;
-
 }
 .contactTags{
     margin-bottom: 0;
@@ -41,11 +40,9 @@
     object-position: top;
 }
 #studyBannerImg1{
-
     object-position: top;
 }
 #studyBannerImg1{
-  
     object-position: top;
 }
 .contactBook{
@@ -90,12 +87,11 @@
     width: 100%;
     height: auto;
     object-fit: fill;
-    /* object-position: top; */
     border-radius: 1.5rem;
 }
 .bla a {
-    all: unset; /* Reset all default styles */
-    display: contents; /* Make the <a> adopt the styles and layout of its children */
+    all: unset; 
+    display: contents;
 }
 pre h3{
     margin-top: 20px;
@@ -142,8 +138,6 @@ pre ul li{
     }
     .bla {
         display: flex;
-
-        /* margin-top: -20px; */
         flex-direction: column;
     }
     .bla button{
@@ -165,7 +159,6 @@ pre ul li{
     .contactTxt{
         font-size: .85rem;
         line-height: 28px;
-       
     }
     .contactSubHeading{
         font-size: 2rem;
@@ -189,7 +182,6 @@ pre ul li{
     .contactCon img:last-child{
         display: none;
     }        
-
 }
 @media only screen and (max-width: 600px){
     .contactHeadings{
@@ -206,13 +198,11 @@ pre ul li{
         height: 250px;
         object-fit: contain;
         object-position: top;
-        
     }
     #studyBannerImg1{
         margin: 0;
         object-position: top;
         left: 0;
-
     }
     #studyBannerImg2{
         visibility: hidden;
