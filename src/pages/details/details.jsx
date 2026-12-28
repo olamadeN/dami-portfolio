@@ -62,13 +62,11 @@ const Details = () => {
                             <span className="workTag">{project.category}</span>
                         </div>
                         <Link to={project.demo} target='_blank'><button className="button">View Prototype <MdArrowOutward size={12} /></button></Link>
-                        
                     </div>                
                 </div>
                 
                 <div data-aos="flip-up" data-aos-offset="200" data-aos-easing="ease-in-sine" data-aos-delay="100" data-aos-duration="600" className="studyBanner container">
                     <img src={project.img2} alt="work sample" id='studyBannerImg1' className="studyBannerImg" />
-                    {/* <img src={project.thumb} alt="work sample" id='studyBannerImg2'className="studyBannerImg" /> */}
                 </div>
                 <div className="pack">
                     <div className="container contactBook">
@@ -86,7 +84,6 @@ const Details = () => {
                         </div>
                     </div>
                 </div>
-
                 <div data-aos="flip-down" data-aos-offset="200" data-aos-easing="ease-in-sine" data-aos-delay="150" data-aos-duration="600" className="pack container">
                     <div className="contactCon">
                         <img src={project.img1} alt="work sample" />
@@ -95,7 +92,6 @@ const Details = () => {
                 </div>
                 <div className="pack">
                     <div className="container">
-                        {/* <p className="contactSubHeading"> Header 2 </p> */}
                         <pre className="contactTxt" dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(project.header2) }}></pre>
                     </div>
                 </div>
@@ -108,9 +104,7 @@ const Details = () => {
                         {project.demo2 && <Link to={project.demo2} target='_blank'><button className="button">View Prototype for Owners <MdArrowOutward size={12} /></button></Link>}
                     </div>
                 </div>
-                
                 <div data-aos="flip-down" data-aos-offset="200" data-aos-easing="ease-in-sine" data-aos-delay="200" data-aos-duration="600" className="pack">
-                    
                     <div className="container">
                         <img className='contactImg' src={project.thumb} alt="work sample" />
                     </div>
