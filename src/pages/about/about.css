@@ -13,9 +13,6 @@
     word-wrap: break-word;
     word-break:normal;
 }
-aside{
-    /* border: solid 2px black; */
-}
 article{
     width: 46rem;
 }
@@ -51,7 +48,6 @@ article{
     text-align: left;
     cursor: pointer;
 }
-
 .bio > button {
     font-size: 1.5rem;
     border: solid 2px #FFFFFF;
@@ -90,26 +86,12 @@ article{
     line-height: 2rem;
     margin: 8px auto;
     color:var(--about_date);
-
 }
 .aboutSocials{
     display: flex;
     gap:1.5rem;
 }
 
-/* @media only screen and (max-width: 400px) {
-    .section .number{
-        font-size: 2.2rem;
-    }
-    article{
-        width: 80%;
-    }
-    .aboutTxtPri{
-        word-wrap: normal;
-        width: auto;
-    }
-    
-} */    
 @media only screen and (max-width: 480px) {
     .about{
         gap:1rem !important;
@@ -147,7 +129,6 @@ article{
 @media only screen and (max-width: 600px) {
     .bio{
         margin-bottom: 40px;
-        /* text-align: left; */
     }
     .section .number{
         font-size: 3.5rem;
@@ -169,7 +150,6 @@ article{
         font-size: .95rem;
         line-height: 24px;
         word-wrap:normal;
-        /* text-align: left; */
     }
     .cvSections{
         gap:2rem;
@@ -185,7 +165,6 @@ article{
         border: solid 2px #FFFFFF;
         background: var(--about_btn_bg);
         padding: 0.55rem 1.35rem;
-       /*  margin-top: -30px; */
     }
     br{
         display: none;
