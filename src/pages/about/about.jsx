@@ -56,14 +56,11 @@ const About = () => {
                 document.getElementById("nos3").classList.remove("active")
                 document.getElementById("nos3.3").classList.remove("active")
             }
-        
     }
     const oneClick3 = () => {
         const id = document.getElementById("education")
         const number = document.getElementById("nos3").classList
-
         id.classList.add("hidden")
-
         if (number.contains("hidden")){
             number.remove("hidden")
             number.add("active")
@@ -80,13 +77,6 @@ const About = () => {
             document.getElementById("nos2.2").classList.remove("active")
         }
     }
-
-/*     const handleDownloadCV = () => {
-        const cv = document.createElement('a');
-        cv.href = '/data/ElizabethOluwadamilolaCv.pdf';  // Path to your file in the public folde
-        cv.download = 'ElizabethOluwadamilolaCv.pdf';
-        cv.click();
-    } */
     return ( 
         <>
             <Helmet>
