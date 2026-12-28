@@ -15,14 +15,12 @@ function App() {
   });
   return (
     <div className="App">
-     
       <BrowserRouter>
         <Navbar />
         <Routes>
           <Route index element={<Homepage/>} />
           <Route path='/about' element={<About />} />
           <Route path='/work' element={<Work />} />
-{/*           <Route path='/cv' element={<Cv />} /> */}
           <Route path='/project/:title' element={<Details />} />
           <Route path='/contact' element={<Contact />} />
         </Routes>
